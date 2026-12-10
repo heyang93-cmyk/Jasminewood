@@ -268,6 +268,21 @@
   .biz-note{font-size:13.5px;font-weight:300;color:var(--muted);margin:-6px 0 18px;max-width:46em;line-height:1.85}
   .chan-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:4px}
   .chan-list span{font-size:13.5px;font-weight:500;border:1.5px solid var(--line-strong);color:var(--ink-2);padding:8px 18px;border-radius:999px}
+  /* STATS BAND — white strip, thin gold rules, big serif numerals */
+  .stats-band{background:var(--paper-card);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .stat{padding:38px 28px 34px;text-align:center}
+  .stat+.stat{border-left:1px solid var(--line)}
+  .stat .stat-num{display:block;font-size:clamp(38px,4.6vw,56px);font-weight:900;line-height:1.1;color:var(--ink);letter-spacing:.02em}
+  .stat .stat-num em{font-style:normal;color:var(--gold-deep);font-size:.62em;font-weight:700;margin-left:4px}
+  .stat .stat-label{display:block;margin-top:10px;font-size:13.5px;font-weight:500;letter-spacing:.18em;color:var(--muted)}
+  @media (max-width:760px){
+    .stats-grid{grid-template-columns:repeat(2,1fr)}
+    .stat{padding:28px 16px 24px}
+    .stat+.stat{border-left:none}
+    .stat:nth-child(even){border-left:1px solid var(--line)}
+    .stat:nth-child(n+3){border-top:1px solid var(--line)}
+  }
 </style>
 </head>
 <body>
@@ -303,12 +318,24 @@
     </div>
   </div>
 
+  <!-- STATS BAND · 数字成绩带 -->
+  <div class="stats-band" aria-label="公司数据概览">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div class="stat rv"><span class="stat-num">20+<em>年</em></span><span class="stat-label">深耕传媒行业</span></div>
+        <div class="stat rv rv-d1"><span class="stat-num">196<em>件</em></span><span class="stat-label">作品与项目</span></div>
+        <div class="stat rv rv-d2"><span class="stat-num">6<em>大</em></span><span class="stat-label">业务板块</span></div>
+        <div class="stat rv rv-d3"><span class="stat-num">3<em>位</em></span><span class="stat-label">创始人核心团队</span></div>
+      </div>
+    </div>
+  </div>
+
   <!-- BUSINESS · 业务 -->
   <section id="business" data-nav="light" style="padding:84px 6vw;background:#faf7f0">
 <div style="max-width:1100px;margin:0 auto">
 <p style="color:#97710a;letter-spacing:.35em;font-size:12px;margin:0 0 14px">BUSINESS · 业务</p>
 <h2 style="font-size:clamp(28px,4vw,44px);margin:0 0 18px;font-weight:600">六大业务，全链路服务</h2>
-<p style="max-width:760px;line-height:1.9;color:#444;margin:0 0 34px">以「影像服务 · 策划服务 · 线下活动 · 宣发服务 · 设计服务 · 咨询报告」为核心的业务矩阵，从主流媒体内容创制到城市文旅 IP 运营，提供覆盖创意、制作、传播与数据应用的全链路综合服务。160 余件作品与项目，全部收录在业务专页。</p>
+<p style="max-width:760px;line-height:1.9;color:#444;margin:0 0 34px">以「影像服务 · 策划服务 · 线下活动 · 宣发服务 · 设计服务 · 咨询报告」为核心的业务矩阵，从主流媒体内容创制到城市文旅 IP 运营，提供覆盖创意、制作、传播与数据应用的全链路综合服务。近 200 件作品与项目，全部收录在业务专页。</p>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px">
 <a href="biz.html#biz-01" style="display:block;padding:20px;border:1px solid #e3d9bd;background:#fff;color:#1a1a1a;text-decoration:none"><b style="color:#97710a">01</b>　影像服务<br><span style="color:#777;font-size:13px">纪录片 · 综艺 · TVC · 宣传片 · 短视频 · XR</span></a>
 <a href="biz.html#biz-02" style="display:block;padding:20px;border:1px solid #e3d9bd;background:#fff;color:#1a1a1a;text-decoration:none"><b style="color:#97710a">02</b>　策划服务<br><span style="color:#777;font-size:13px">大型融媒体 · 文旅 IP</span></a>
