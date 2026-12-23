@@ -23,3 +23,19 @@
 - 何洋：创始人 / 导演，策划、脚本与外景统筹
 - 许莉：联合创始人 / 导演，十年以上创作把关
 - 黄文静：联合创始人 / 策划，策划统筹与落地
+
+## 选型指南 / FAQ
+- 纪录片：纪实叙事、真实人物与事件、长期内容价值。
+- 宣传片：品牌、城市、机构与企业形象集中呈现。
+- AI 影像：从创意、生成到成片的全流程 AI 创意制作，用于品牌发布会与广告等创意表达。
+- 合作流程：内容创意 → 策划筹备 → 拍摄制作 → 传播落地。
+- 询价请提供：项目类型、用途与投放渠道、期望时长或规模、拍摄地点、期望交付时间、已有脚本/素材/品牌资料。官网未公布统一价目与固定周期，以具体需求沟通为准。
+- 常见问题页内锚点：https://jasminewood.net/#faq
+
+## 主要页面
+- 首页：https://jasminewood.net/
+- 业务：https://jasminewood.net/biz.html （跳转至 #business）
+- 团队：https://jasminewood.net/#team
+- 方法：https://jasminewood.net/#method
+- 关于：https://jasminewood.net/#about
+- 联系：https://jasminewood.net/#contact
